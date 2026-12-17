@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0e13">
+  <meta name="description" content="The engineering portfolio of Zackery Gast.">
+  <title>Zackery Gast | Aerospace Engineering</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="wordmark" href="#home" aria-label="Zackery Gast, home"><span class="wordmark-mark">ZG</span><span>ZACKERY GAST</span></a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#resume">Resume</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <span class="header-note"><span class="status-dot"></span> ENGINEERING PORTFOLIO</span>
+  </header>
+
+  <main id="main">
+    <section class="hero section-shell" id="home" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> AEROSPACE · DESIGN · FLIGHT</p>
+        <h1 id="hero-title">Zackery<br><span>Gast.</span></h1>
+        <p class="hero-intro">Aerospace systems, from design to flight.</p>
+        <p class="hero-bio">I’m an Aerospace Engineering student at Georgia Tech in the John H. Martinson Honors Program, interested in aerospace systems, hands-on design, and turning technical ideas into practical solutions.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore projects <span aria-hidden="true">↘</span></a>
+          <a class="text-link" href="#about">A little about me <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-label art-label-top"><span>FIG. 01</span><span>FLIGHT SYSTEMS</span></div>
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="orbit orbit-three"></div>
+        <svg class="hero-vehicle" viewBox="0 0 300 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M150 31C137 76 129 111 129 160V255L104 328L127 316L150 341L173 316L196 328L171 255V160C171 111 163 76 150 31Z" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M130 195H170M130 239H170M139 292H161M150 341V383M129 255L86 291L104 328M171 255L214 291L196 328" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M142 157C142 150 146 145 150 145C154 145 158 150 158 157V184H142V157Z" stroke="currentColor" stroke-width="1.5"/>
+          <circle cx="150" cy="213" r="4" fill="currentColor"/>
+          <path d="M150 20V4M80 383H220M103 403H197" stroke="currentColor" stroke-width="1" stroke-dasharray="3 6"/>
+          <path d="M93 190H51M207 190H249M91 240H36M209 240H264" stroke="currentColor" stroke-width="1" stroke-dasharray="2 5"/>
+        </svg>
+        <span class="art-coordinate coordinate-one">41° 30′ N</span>
+        <span class="art-coordinate coordinate-two">DESIGN / 001</span>
+        <div class="art-label art-label-bottom"><span>CONCEPT TO PROTOTYPE</span><span>2024 — PRESENT</span></div>
+      </div>
+      <div class="hero-index"><span>01</span><span class="index-rule"></span><span>04</span></div>
+    </section>
+
+    <section class="projects-section section-shell section-space" id="projects" aria-labelledby="projects-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-line"></span> SELECTED WORK</p>
+          <h2 id="projects-title">Built to <span>learn.</span></h2>
+        </div>
+        <p class="section-aside">A few experiments in making ideas<br>work in the real world.</p>
+      </div>
+
+      <div class="project-grid">
+        <button class="project-card" type="button" data-project="restaurant-module" aria-haspopup="dialog">
+          <span class="card-image-wrap">
+            <img src="Images/Mookies%20Project%20CAD.jpg" alt="CAD model of the wireless restaurant communication module enclosure" loading="lazy">
+            <span class="card-number">01 / COMMUNICATION</span>
+            <span class="card-open" aria-hidden="true">↗</span>
+          </span>
+          <span class="card-content">
+            <span class="card-category">WIRELESS · PRODUCT DESIGN</span>
+            <span class="card-title">Wireless Restaurant Communication Module</span>
+            <span class="card-summary">A wireless transmitter-and-receiver system to improve coordination between the kitchen and host stand.</span>
+          </span>
+        </button>
+
+        <button class="project-card" type="button" data-project="ambient-audio" aria-haspopup="dialog">
+          <span class="card-image-wrap">
+            <img src="Images/ESAP%20Project%203.jpg" alt="Presentation photo from the adaptive ambient audio device project" loading="lazy">
+            <span class="card-number">02 / SENSOR SYSTEMS</span>
+            <span class="card-open" aria-hidden="true">↗</span>
+          </span>
+          <span class="card-content">
+            <span class="card-category">MEMS · AMBIENT AUDIO</span>
+            <span class="card-title">Micro-Electro-Mechanical Systems Adaptive Ambient Audio Device</span>
+            <span class="card-summary">A laptop audio device that adapts playback volume to changing ambient noise.</span>
+          </span>
+        </button>
+
+        <button class="project-card" type="button" data-project="rocket" aria-haspopup="dialog">
+          <span class="card-image-wrap">
+            <img src="Images/Rocket%20V3%20Exploded.jpg" alt="Exploded technical drawing of a 3D-printed model rocket" loading="lazy">
+            <span class="card-number">03 / FLIGHT</span>
+            <span class="card-open" aria-hidden="true">↗</span>
+          </span>
+          <span class="card-content">
+            <span class="card-category">MASS · ALTITUDE · PROTOTYPING</span>
+            <span class="card-title">Optimizing the Mass and Altitude of a 3-D Printed Model Rocket</span>
+            <span class="card-summary">Testing the feasibility of an all-3D-printed model rocket and exploring mass tradeoffs.</span>
+          </span>
+        </button>
+
+        <button class="project-card" type="button" data-project="glider" aria-haspopup="dialog">
+          <span class="card-image-wrap">
+            <img src="Images/Glider.png" alt="Balsa wood glider project" loading="lazy">
+            <span class="card-number">04 / AIRFRAME</span>
+            <span class="card-open" aria-hidden="true">↗</span>
+          </span>
+          <span class="card-content">
+            <span class="card-category">AERODYNAMICS · FLIGHT TESTING</span>
+            <span class="card-title">Balsa Wood Glider: Aerodynamic Design &amp; Flight Testing</span>
+            <span class="card-summary">A NACA 4412 balsa wood glider designed to fly at least 20 feet.</span>
+          </span>
+        </button>
+      </div>
+    </section>
+
+    <section class="about-section section-shell section-space" id="about" aria-labelledby="about-title">
+      <div class="about-marker">
+        <p class="eyebrow"><span class="eyebrow-line"></span> THE PERSON BEHIND THE PROJECTS</p>
+        <span class="about-stamp" aria-hidden="true">ZG<span>✳</span></span>
+      </div>
+      <div class="about-copy">
+        <h2 id="about-title">Designing systems for <span>flight—and beyond.</span></h2>
+        <div class="about-details">
+          <p>I study Aerospace Engineering at the Georgia Institute of Technology and am part of the John H. Martinson Honors Program. I’m joining the Aerospace Systems Design Laboratory’s Lunar Base Architecture &amp; Construction research team, where I’ll model autonomous rovers and lunar habitat infrastructure. My interests span aerospace design, systems engineering, prototyping, and operations.</p>
+          <p>Before Georgia Tech, I studied nanotechnology at Penn Engineering’s Summer Academy (ESAP), where I received the Penn Engineering Ligand Award. My project work includes a 3D-printed rocket altitude study and a wireless microcontroller display system for improving restaurant kitchen-to-front-of-house communication. Outside the lab, I’ve led a 200+ member honor society, taught AP Physics 1 as a paraprofessional intern, and am logging flight hours toward a Private Pilot License.</p>
+        </div>
+        <a class="text-link" href="#contact">Get in touch <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+
+    <section class="resume-section section-shell" id="resume" aria-labelledby="resume-title">
+      <div>
+        <p class="eyebrow"><span class="eyebrow-line"></span> EXPERIENCE & EDUCATION</p>
+        <h2 id="resume-title">More on paper.</h2>
+      </div>
+      <p class="resume-note">For a closer look at my experience and background, view my resume.</p>
+      <a class="button button-outline" href="Zackery%20Gast%20Resume.pdf" target="_blank" rel="noopener">View resume <span aria-hidden="true">↗</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer section-shell" id="contact">
+    <div>
+      <p class="eyebrow"><span class="eyebrow-line"></span> CONTACT</p>
+      <h2>Let’s build<br><span>what’s next.</span></h2>
+    </div>
+    <div class="footer-right">
+      <p>For project inquiries, collaboration, or a good engineering challenge, get in touch.</p>
+      <div class="contact-links">
+        <a class="text-link" href="mailto:zackgast@icloud.com">zackgast@icloud.com</a>
+        <a class="text-link" href="https://www.linkedin.com/in/zackery-gast" target="_blank" rel="noopener noreferrer">LinkedIn profile <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <a class="wordmark footer-wordmark" href="#home"><span class="wordmark-mark">ZG</span><span>ZACKERY GAST</span></a>
+      <span>DESIGNED WITH CURIOSITY · © <span id="current-year">2025</span></span>
+      <a class="back-to-top" href="#home">BACK TO TOP ↑</a>
+    </div>
+  </footer>
+
+  <dialog class="project-dialog" aria-labelledby="dialog-title">
+    <button class="dialog-close" type="button" aria-label="Close project details">×</button>
+    <div class="dialog-gallery">
+      <div class="dialog-image-wrap">
+        <img class="dialog-image" src="" alt="">
+        <button class="gallery-arrow gallery-previous" type="button" aria-label="Previous project photo">←</button>
+        <button class="gallery-arrow gallery-next" type="button" aria-label="Next project photo">→</button>
+        <div class="gallery-image-meta">
+          <span class="dialog-image-caption"></span>
+          <span class="dialog-image-count" aria-live="polite"></span>
+        </div>
+      </div>
+      <div class="gallery-thumbnails" role="group" aria-label="Project photos"></div>
+    </div>
+    <div class="dialog-content">
+      <p class="eyebrow dialog-category"></p>
+      <h2 id="dialog-title"></h2>
+      <div class="dialog-details">
+        <section>
+          <h3>Goal</h3>
+          <p class="dialog-goal"></p>
+        </section>
+        <section>
+          <h3>My role</h3>
+          <p class="dialog-role"></p>
+        </section>
+        <section>
+          <h3>Tools used</h3>
+          <p class="dialog-tools"></p>
+        </section>
+        <section>
+          <h3>Results & next steps</h3>
+          <p class="dialog-results"></p>
+        </section>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
